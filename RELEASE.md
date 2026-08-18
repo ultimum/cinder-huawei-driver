@@ -1,7 +1,7 @@
 # 26.1.0
 ## Mappings between Driver and OpenStack versions
 
-| OpenStack |Mitaka|Newton|Ocata|Pike|Queens|Rocky|Stein|Train|Ussuri|Victoria|Wallaby|Xena|Yoga|Zed|Antelope|Bobcat|Caracal|Dalmatian|Epoxy|Flamingo
+| OpenStack |Mitaka|Newton|Ocata|Pike|Queens|Rocky|Stein|Train|Ussuri|Victoria|Wallaby|Xena|Yoga|Zed|Antelope|Bobcat|Caracal|Dalmatian|Epoxy|Flamingo|Gazpacho
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |Cinder Driver|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|
 |Manila Driver|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|√|x|x|
